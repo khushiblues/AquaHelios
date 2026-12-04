@@ -54,22 +54,6 @@ Solar PV panel -> Charge control -> Battery -> Powers fans + Peltier modules
 | Water treatment | Integrated filtration for potable output |
 | Domain | Embedded / power electronics / thermal design |
 
-<!-- Add your own specifics here: Peltier model numbers, panel wattage, battery type, microcontroller, sensors -->
-
-## Results
-
-<!-- Add measured numbers only if you have them: liters per day, humidity and temperature conditions, power draw -->
-
-## Gallery
-
-<!-- Add photos of the prototype, circuit diagram and block diagram -->
-
-## Team
-
-Co-invented by a 6-member team at YCCE Nagpur.
-
-- Khushi Girnare
-- *(add teammates and your faculty guide)*
 
 ## Future scope
 
