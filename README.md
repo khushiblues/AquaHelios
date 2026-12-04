@@ -77,6 +77,4 @@ Co-invented by a 6-member team at YCCE Nagpur.
 - Higher water yield through improved heat dissipation
 - Scaling up for commercialization via licensing, a startup or technology transfer
 
-## License
 
-*(Add a license, e.g. MIT, if you plan to publish code or design files.)*
